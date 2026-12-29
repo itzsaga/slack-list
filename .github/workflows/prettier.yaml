@@ -14,6 +14,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v7
-    - uses: creyD/prettier_action@v4.6
+    - uses: creyD/prettier_action@v4.7.0
       with:
         prettier_options: --check .
